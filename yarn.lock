@@ -263,10 +263,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@cdk8s/projen-common@^0.1.58":
-  version "0.1.58"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.58.tgz#c20783b603f8ac9de8e3d58dafee975f53d7dbe1"
-  integrity sha512-DnxdZzrVAMtZ4GZyg7GNI+qEI5x0oWh4EUMo4PvIB562bOA78h7Evlzgv4YwgzieqhbKTqOQjUiYzJ/8W9taXg==
+"@cdk8s/projen-common@^0.1.59":
+  version "0.1.59"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.59.tgz#170a72291c31debcf70a49e950e9b49f1324a1ee"
+  integrity sha512-6IYgd/sQpk65Fk6Q5REJR/F8zT9pwMGAumPRsLZ5/JKzcDkavT39A4ZNdPQLm1Jyrmirwf4XE0fK18mLLsMgVg==
   dependencies:
     codemaker "^1.143.0"
     deepmerge "^4.3.1"
