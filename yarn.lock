@@ -263,10 +263,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@cdk8s/projen-common@^0.1.59":
-  version "0.1.59"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.59.tgz#170a72291c31debcf70a49e950e9b49f1324a1ee"
-  integrity sha512-6IYgd/sQpk65Fk6Q5REJR/F8zT9pwMGAumPRsLZ5/JKzcDkavT39A4ZNdPQLm1Jyrmirwf4XE0fK18mLLsMgVg==
+"@cdk8s/projen-common@^0.1.60":
+  version "0.1.60"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.60.tgz#ae01b52d24fd7d75166faffd2be6cde03c1a5c04"
+  integrity sha512-4bXM7Q5wLImCZaHCHk7/+KuG5ihi3XejjNl52+X54vozbicN1gCkuGreQdfpq5azNnlgxLQA1yEmzEaayt4blw==
   dependencies:
     codemaker "^1.143.0"
     deepmerge "^4.3.1"
@@ -6657,10 +6657,10 @@ proggy@^2.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-2.0.0.tgz#154bb0e41d3125b518ef6c79782455c2c47d94e1"
   integrity sha512-69agxLtnI8xBs9gUGqEnK26UfiexpHy+KUpBQWabiytQjnn5wFY8rklAi7GRfABIuPNnQ/ik48+LGLkYYJcy4A==
 
-projen@^0.105.15:
-  version "0.105.15"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.15.tgz#2ce315d99170d13380ef44da94a510cb7e7b073c"
-  integrity sha512-+vytWoAQ/X3LXNBQko2c4neKeGILnAENrPmPrb8p5r+/fEqBzNNx3bk7TkQtZZyluEd1xDx5ml2JbkububfUoA==
+projen@^0.105.17:
+  version "0.105.17"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.17.tgz#6be7a6a8a498ac418f4a0df20f60fb3b772ace59"
+  integrity sha512-TASDUpDsqaP56MSrie1wxtjUHTuADrNw8JgF7JZEmD8ixh5ixI83yQLkt5HJRSHnzS3lUoIrjYjRDQCV+3aR3g==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
