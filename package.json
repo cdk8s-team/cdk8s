@@ -36,7 +36,7 @@
     "@typescript-eslint/eslint-plugin": "^8",
     "@typescript-eslint/parser": "^8",
     "cdk8s": "^2.70.130",
-    "cdk8s-cli": "^2.207.90",
+    "cdk8s-cli": "^2.207.91",
     "cdk8s-plus-35": "^2.0.19",
     "cdk8s-plus-36": "^2.0.16",
     "cdk8s-plus-37": "^2.0.17",
