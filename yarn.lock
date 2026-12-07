@@ -1160,34 +1160,34 @@
   dependencies:
     "@octokit/openapi-types" "^24.2.0"
 
-"@oozcitak/dom@^2.0.2":
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/@oozcitak/dom/-/dom-2.0.2.tgz#0f447f0b736aa6f36c5556ba811a44e56c71c26c"
-  integrity sha512-GjpKhkSYC3Mj4+lfwEyI1dqnsKTgwGy48ytZEhm4A/xnH/8z9M3ZVXKr/YGQi3uCLs1AEBS+x5T2JPiueEDW8w==
+"@oozcitak/dom@^3.0.1":
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/@oozcitak/dom/-/dom-3.0.1.tgz#a84a6cd00140de43d38749922e7d9373c31643a8"
+  integrity sha512-ycdCiL6+/vHdf8RD1JuWuPdIVzOiWXsWL/KUiBsadfxURZZAa3iIplYc4AXryDnzl3WCRm1z+ulfJ+PgdTcOXQ==
   dependencies:
-    "@oozcitak/infra" "^2.0.2"
-    "@oozcitak/url" "^3.0.0"
-    "@oozcitak/util" "^10.0.0"
+    "@oozcitak/infra" "^3.0.1"
+    "@oozcitak/url" "^4.0.1"
+    "@oozcitak/util" "^11.0.1"
 
-"@oozcitak/infra@^2.0.2":
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/@oozcitak/infra/-/infra-2.0.2.tgz#e2f1cc0eeca3ac5cd551f0326a5f66f00cf1138b"
-  integrity sha512-2g+E7hoE2dgCz/APPOEK5s3rMhJvNxSMBrP+U+j1OWsIbtSpWxxlUjq1lU8RIsFJNYv7NMlnVsCuHcUzJW+8vA==
+"@oozcitak/infra@^3.0.1":
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/@oozcitak/infra/-/infra-3.0.1.tgz#b9f66656ab8078fcc07d9292d381d9e89b13df6e"
+  integrity sha512-HymARIbg4MB3TZKmeT+DX3x4n6lPwAd6gjm1P0u3w05gteaaZCROk8N6hq7efW/jwfT33PDsWqi4oALw7WCaxQ==
   dependencies:
-    "@oozcitak/util" "^10.0.0"
+    "@oozcitak/util" "^11.0.1"
 
-"@oozcitak/url@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@oozcitak/url/-/url-3.0.0.tgz#a03c959c67e28aba9e29b2d35cd50d26cb5f2cc4"
-  integrity sha512-ZKfET8Ak1wsLAiLWNfFkZc/BraDccuTJKR6svTYc7sVjbR+Iu0vtXdiDMY4o6jaFl5TW2TlS7jbLl4VovtAJWQ==
+"@oozcitak/url@^4.0.1":
+  version "4.0.2"
+  resolved "https://registry.yarnpkg.com/@oozcitak/url/-/url-4.0.2.tgz#e9085921ab17dc52bb5fda3c1bd65e4afad13494"
+  integrity sha512-txD1d7ploZEAvuJHY9u4bvBq4Lncf/DJzhgJZJ+bc1YeyhVjE5CK/TjXiw9hSXDgqXT/WkMt/7Cv6FmazlYMjQ==
   dependencies:
-    "@oozcitak/infra" "^2.0.2"
-    "@oozcitak/util" "^10.0.0"
+    "@oozcitak/infra" "^3.0.1"
+    "@oozcitak/util" "^11.0.1"
 
-"@oozcitak/util@^10.0.0":
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/@oozcitak/util/-/util-10.0.0.tgz#f6b40472d96c210094a556ee5ccb8e77f1bd30af"
-  integrity sha512-hAX0pT/73190NLqBPPWSdBVGtbY6VOhWYK3qqHqtXQ1gK7kS2yz4+ivsN07hpJ6I3aeMtKP6J6npsEKOAzuTLA==
+"@oozcitak/util@^11.0.1", "@oozcitak/util@^11.0.3":
+  version "11.0.3"
+  resolved "https://registry.yarnpkg.com/@oozcitak/util/-/util-11.0.3.tgz#44ee6bbdebeb12a3cc8888b82c13ac3263380d7e"
+  integrity sha512-nxY0IuSe1WK4Ag5wGx1+fZBQyV2auhuL6ffac97QezSsGHe72T17d84mCXtxguu2eKRR9B8xXt2wp9uiziZMVw==
 
 "@pkgjs/parseargs@^0.11.0":
   version "0.11.0"
@@ -5113,10 +5113,17 @@ js-yaml@^3.10.0, js-yaml@^3.13.1:
     argparse "^1.0.7"
     esprima "^4.0.0"
 
-js-yaml@^4.1.0, js-yaml@^4.1.1, js-yaml@^4.3.2:
+js-yaml@^4.1.0, js-yaml@^4.3.2:
   version "4.3.2"
   resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.2.tgz#8e44fb14a2643c59726bb15787b5f1512cb3d3fb"
   integrity sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==
+  dependencies:
+    argparse "^2.0.1"
+
+js-yaml@^4.1.1:
+  version "4.3.3"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.3.tgz#05026444ba28c5fcb391f1cc6a318784b9f26687"
+  integrity sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==
   dependencies:
     argparse "^2.0.1"
 
@@ -6657,10 +6664,10 @@ proggy@^2.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-2.0.0.tgz#154bb0e41d3125b518ef6c79782455c2c47d94e1"
   integrity sha512-69agxLtnI8xBs9gUGqEnK26UfiexpHy+KUpBQWabiytQjnn5wFY8rklAi7GRfABIuPNnQ/ik48+LGLkYYJcy4A==
 
-projen@^0.105.19:
-  version "0.105.19"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.19.tgz#fa9eb35956f9deb0910f512e9c5ed7625586ed8d"
-  integrity sha512-AOGl3i//kOrKLhqm15veHuAPLjO8QWMHY/PURqF64dFeXF1ZhDWaImTmiOfxVFgq6MLZmo111VJe+HHALSOkTA==
+projen@^0.105.25:
+  version "0.105.25"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.25.tgz#e320907c5e9f8fd111cd38128b50e0a53e62345f"
+  integrity sha512-RzXlOGIh7wp8FBwnhMCtL8nJkfImOAvn5hY6pE6x27GLu/Aa5Zb1WfghYEPXmeuWpQPC54d2pPcKwEwBT68ubw==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -6675,7 +6682,7 @@ projen@^0.105.19:
     parse-conflict-json "^4.0.0"
     properties-file "^5.0.7"
     semver "^7.8.6"
-    xmlbuilder2 "^4.0.3"
+    xmlbuilder2 "^4.1.0"
     yaml "^2.2.2"
     yargs "^17.7.3"
 
@@ -8328,14 +8335,15 @@ xml@^1.0.1:
   resolved "https://registry.yarnpkg.com/xml/-/xml-1.0.1.tgz#78ba72020029c5bc87b8a81a3cfcd74b4a2fc1e5"
   integrity sha512-huCv9IH9Tcf95zuYCsQraZtWnJvBtLVE0QHMOs8bWyZAFZNDcYjsPq1nEx8jKA9y+Beo9v+7OBPRisQTjinQMw==
 
-xmlbuilder2@^4.0.3:
-  version "4.0.3"
-  resolved "https://registry.yarnpkg.com/xmlbuilder2/-/xmlbuilder2-4.0.3.tgz#91660fa6d30f19d716f8b1194c567686d4402c63"
-  integrity sha512-bx8Q1STctnNaaDymWnkfQLKofs0mGNN7rLLapJlGuV3VlvegD7Ls4ggMjE3aUSWItCCzU0PEv45lI87iSigiCA==
+xmlbuilder2@^4.1.0:
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/xmlbuilder2/-/xmlbuilder2-4.1.0.tgz#f7d4c37df3707682944cd8e43065eadcf969a1a9"
+  integrity sha512-WnISm7eVpHIEssC9zcuY95mFCReeYARaT3Y0kvhyWaJXtTQzcQaOoCQeM4egqabkAPMWnxyCtiidMIaZubBLzQ==
   dependencies:
-    "@oozcitak/dom" "^2.0.2"
-    "@oozcitak/infra" "^2.0.2"
-    "@oozcitak/util" "^10.0.0"
+    "@oozcitak/dom" "^3.0.1"
+    "@oozcitak/infra" "^3.0.1"
+    "@oozcitak/url" "^4.0.1"
+    "@oozcitak/util" "^11.0.3"
     js-yaml "^4.1.1"
 
 xmlbuilder@^15.1.1:
