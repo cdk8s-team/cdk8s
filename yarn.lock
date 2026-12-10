@@ -6656,10 +6656,10 @@ proggy@^2.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-2.0.0.tgz#154bb0e41d3125b518ef6c79782455c2c47d94e1"
   integrity sha512-69agxLtnI8xBs9gUGqEnK26UfiexpHy+KUpBQWabiytQjnn5wFY8rklAi7GRfABIuPNnQ/ik48+LGLkYYJcy4A==
 
-projen@^0.105.27:
-  version "0.105.27"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.27.tgz#fc3cc976e143f8054b8365646694cfc6fc6dfddf"
-  integrity sha512-YZ8mwoF+jAX1eKt4vqNQOMMBgRVqHqwzc0WaT0qJJ/btsoViIKFUBcESWMs9VuTmhs4OESYQ2pq+jGXvYdjtdA==
+projen@^0.105.28:
+  version "0.105.28"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.28.tgz#d162fc309d750db5aa713d17989ad6030cf6fe5b"
+  integrity sha512-P1C5UxUULrKeLEV2n+t+Rb7R48cyHLSvJx4cyRuhLLi1+KYxP3iYPaFYYkNgoWFO7FFvEJ7onIAGKt5wcZzjAQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -6717,9 +6717,9 @@ promzard@^1.0.0:
     read "^3.0.1"
 
 properties-file@^5.0.7:
-  version "5.0.7"
-  resolved "https://registry.yarnpkg.com/properties-file/-/properties-file-5.0.7.tgz#9e3ea91e9acc013120a477de76e92f9a948f7f28"
-  integrity sha512-Hoae9SnNTJebHujv5gdOtb7stArj27GcKzWxerrQgjuHasE+VT7G10Q6rR2wRWTjaACkT4zRigAtqnkMOz9BIA==
+  version "5.0.8"
+  resolved "https://registry.yarnpkg.com/properties-file/-/properties-file-5.0.8.tgz#c64e02d8026b491422b8c3e2be213140bf2c3fe6"
+  integrity sha512-IF5xMPUA0skzvA7usYHIkR1i4AO85g4GhXckminamCGcC9mgeS3oHSt9d4G28S19zm+UiMLVGuT+A1hyA4eKkg==
 
 protocols@^2.0.0, protocols@^2.0.1:
   version "2.0.3"
