@@ -17,19 +17,19 @@
   integrity sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==
 
 "@babel/core@^7.1.0", "@babel/core@^7.12.3", "@babel/core@^7.7.2", "@babel/core@^7.8.0":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/core/-/core-7.29.17.tgz#c3eacde50b2643d95e371085a28cb0223d74acf5"
-  integrity sha512-dP4g0UpATLviwEEb46bBaeL5MyW3q7LwqGoaQJvjXGS8tdpxckLtDTI9FBwA5ioVHnYoR2nRqCf1BmlMwbZV5A==
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/core/-/core-7.29.19.tgz#5ec1ae82916043d597ef66010c91f19fa4e27ab7"
+  integrity sha512-NX8UhmsppfWGTOgqJBs5XF4NopcF8/7kKvFm+1DieVDt+58Jg/rzHkERYvnipkQ/CaYuDlMOY0XpHLQuiAIRPw==
   dependencies:
     "@babel/code-frame" "^7.29.17"
-    "@babel/generator" "^7.29.17"
+    "@babel/generator" "^7.29.19"
     "@babel/helper-compilation-targets" "^7.29.17"
     "@babel/helper-module-transforms" "^7.29.17"
-    "@babel/helpers" "^7.29.17"
-    "@babel/parser" "^7.29.17"
+    "@babel/helpers" "^7.29.19"
+    "@babel/parser" "^7.29.19"
     "@babel/template" "^7.29.17"
-    "@babel/traverse" "^7.29.17"
-    "@babel/types" "^7.29.17"
+    "@babel/traverse" "^7.29.18"
+    "@babel/types" "^7.29.18"
     "@jridgewell/remapping" "^2.3.5"
     convert-source-map "^2.0.0"
     debug "^4.1.0"
@@ -37,13 +37,13 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/generator@^7.29.17", "@babel/generator@^7.7.2":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.17.tgz#8eadeacf2f1225c736a1da261bcb8d627ddbe7d7"
-  integrity sha512-xjNUVINWex7s4U0vESYwa8ChCBnmvhCQ6nkAdnhM8WYPlhXvU9D9fPurOSYQLV4FwcNXacDkN/MWIPNHsTI2OA==
+"@babel/generator@^7.29.17", "@babel/generator@^7.29.19", "@babel/generator@^7.7.2":
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.19.tgz#baca2dc548342dede0e61841194adb2af3c7fb37"
+  integrity sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==
   dependencies:
-    "@babel/parser" "^7.29.17"
-    "@babel/types" "^7.29.17"
+    "@babel/parser" "^7.29.19"
+    "@babel/types" "^7.29.18"
     "@jridgewell/gen-mapping" "^0.3.12"
     "@jridgewell/trace-mapping" "^0.3.28"
     jsesc "^3.0.2"
@@ -101,18 +101,18 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz#40bef710e23dfa0d90d93cdf87ea0a0be86c2529"
   integrity sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==
 
-"@babel/helpers@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.29.17.tgz#cf5006be16878ce97393916916c6b69c94662701"
-  integrity sha512-Q7LRJjIiFAiOtfkVBzXe4op1tQ8dXYsRsdojKzLfERndnXcmyyn9RZIBlSJzFo0O3CouXV3Tvb8AGolaDr1M7A==
+"@babel/helpers@^7.29.19":
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.29.19.tgz#b60196afb14676f24fb6a3879dc7840333894cd7"
+  integrity sha512-osRuTm8SyA/jYg/+FlamAvYnCxFI89Br9nFOzDCCQrhS7pa/Z017V4E539cQux5AWtbFm4Od2SAqBAbbX2dA4w==
   dependencies:
     "@babel/template" "^7.29.17"
-    "@babel/types" "^7.29.17"
+    "@babel/types" "^7.29.18"
 
-"@babel/parser@^7.1.0", "@babel/parser@^7.14.7", "@babel/parser@^7.20.7", "@babel/parser@^7.29.17", "@babel/parser@^7.29.18":
-  version "7.29.18"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.18.tgz#206f34b823f2fe4f4d4b14bd4e65690bf76e44fb"
-  integrity sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==
+"@babel/parser@^7.1.0", "@babel/parser@^7.14.7", "@babel/parser@^7.20.7", "@babel/parser@^7.29.17", "@babel/parser@^7.29.18", "@babel/parser@^7.29.19":
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
+  integrity sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==
   dependencies:
     "@babel/types" "^7.29.18"
 
@@ -237,7 +237,7 @@
     "@babel/parser" "^7.29.17"
     "@babel/types" "^7.29.17"
 
-"@babel/traverse@^7.29.17", "@babel/traverse@^7.7.2":
+"@babel/traverse@^7.29.17", "@babel/traverse@^7.29.18", "@babel/traverse@^7.7.2":
   version "7.29.18"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.18.tgz#b9d69864e44d51e635b85052689273b89d159821"
   integrity sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==
@@ -1781,9 +1781,9 @@ acorn@^7.1.1:
   integrity sha512-nQyp0o1/mNdbTO1PO6kHkwSrmgZ0MT/jCCpNiwbUjGoRN4dlBhqJtoQuCnEOKzgTVwg0ZWiCoQy6SxMebQVh8A==
 
 acorn@^8.11.0, acorn@^8.15.0, acorn@^8.2.4, acorn@^8.4.1:
-  version "8.19.1"
-  resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.19.1.tgz#a0df8be263b6a1a6b0040b0681eae977041bd2aa"
-  integrity sha512-mInUbZ0iZgx5X8kwOZ+LK7J5K/B4Ykb9KSZ63JVNFtbyFH2k7yj+dsjntynqwms6O3q9ck37mK22aDRoqi7+KA==
+  version "8.19.2"
+  resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.19.2.tgz#1430fc0ea61aee5d6efad95312ea49670515cd9c"
+  integrity sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==
 
 add-stream@^1.0.0:
   version "1.0.0"
@@ -2310,9 +2310,9 @@ camelcase@^6.2.0, camelcase@^6.3.0:
   integrity sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==
 
 caniuse-lite@^1.0.30001826:
-  version "1.0.30001832"
-  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001832.tgz#ef0b302c7724459d5090275426b31353e8a43ed0"
-  integrity sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==
+  version "1.0.30001833"
+  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001833.tgz#3eae310a0d9eb5093ca468bb89b337c091e9f9ad"
+  integrity sha512-XJcnnYFV24XmwtjzSWuL0kXxIzVT7o7V3FQevoF/jfMn4AYLhr3FGXAzUwyS82mXyVW6X9i9rb4SgB/jUPPYFA==
 
 case@^1.6.3:
   version "1.6.3"
