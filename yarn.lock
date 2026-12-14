@@ -2319,10 +2319,10 @@ case@^1.6.3:
   resolved "https://registry.yarnpkg.com/case/-/case-1.6.3.tgz#0a4386e3e9825351ca2e6216c60467ff5f1ea1c9"
   integrity sha512-mzDSXIPaFwVDvZAHqZ9VlbyF4yyXRuX6IvB06WvPYkqJVO24kX1PPhv9bfpKNFZyxYFmmgo03HUiD8iklmJYRQ==
 
-cdk8s-cli@^2.207.93:
-  version "2.207.93"
-  resolved "https://registry.yarnpkg.com/cdk8s-cli/-/cdk8s-cli-2.207.93.tgz#77fcb42294c66c88730e6e2894f457552b6661c8"
-  integrity sha512-O1rz5h5ccePff432pl7h0TYzM0zUEsuu4DJkEldg2HUy0jPjUwuDhS1g635umx8qD27AqAY3/YVdxtIBk0lYAA==
+cdk8s-cli@^2.207.94:
+  version "2.207.94"
+  resolved "https://registry.yarnpkg.com/cdk8s-cli/-/cdk8s-cli-2.207.94.tgz#a120dd62a8d1dba27825f038c946b8ab432d3c2f"
+  integrity sha512-1ObgLlVzUhSmoKK7usHkJMg9pJ8uI/8THZWj4+24/rnECOxfPU6G8N/zwDJ9FipUmkZUkL98bDnw2a3QRbbbiA==
   dependencies:
     "@types/node" "^16"
     ajv "^8.20.0"
@@ -2333,7 +2333,7 @@ cdk8s-cli@^2.207.93:
     constructs "^10.8.1"
     fs-extra "^8"
     jsii-pacmak "^1.143.0"
-    jsii-rosetta "^5.9.79"
+    jsii-rosetta "^5.9.80"
     jsii-srcmak "0.1.1319"
     json2jsii "0.5.19"
     semver "^7.8.6"
@@ -5187,10 +5187,10 @@ jsii-reflect@^1.143.0:
     oo-ascii-tree "^1.143.0"
     yargs "^17.7.3"
 
-jsii-rosetta@^5.9.3, jsii-rosetta@^5.9.79:
-  version "5.9.79"
-  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.79.tgz#6d6197d6bc1e1dda329a9d07fab7b22101d8f1aa"
-  integrity sha512-Mnpe4fFuQlqwaP9vZOuTOLipRS2D7bp3m6p5WemNAvtX+IetOBFksbdrhFg9K2+M6QDxE+Zby/eghbIEhovsYQ==
+jsii-rosetta@^5.9.3, jsii-rosetta@^5.9.80:
+  version "5.9.80"
+  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.80.tgz#700687f3f3e9a2bdf933653f9fb64146744f6d6c"
+  integrity sha512-qr9+IlByShca2zZQJp8yWNgd9hybInWr2y07E/NjhactJSnly3rwtdtRo1QCiG1y9U5/GQWy4t+iGUVtS8fxKA==
   dependencies:
     "@jsii/check-node" "^1.143.0"
     "@jsii/spec" "^1.143.0"
@@ -5219,9 +5219,9 @@ jsii-srcmak@0.1.1319:
     yargs "^17.7.2"
 
 jsii@~5.9.1, jsii@~5.9.3:
-  version "5.9.64"
-  resolved "https://registry.yarnpkg.com/jsii/-/jsii-5.9.64.tgz#3c33fe2db16ff4537a78232ded1689f9673d1482"
-  integrity sha512-f/OdRXOhcwmkz/Xl9mfg45yWaUtN8u08FhHeaLZ6ONmn0+KRuofVqLSTQB5cZit0aWj114U7sLOXT8dyjuEY8w==
+  version "5.9.65"
+  resolved "https://registry.yarnpkg.com/jsii/-/jsii-5.9.65.tgz#41948a052fc2a50794bc0458d69eeeb4c5c2b208"
+  integrity sha512-O15UyapQrhMaYghbk4NghRpgp2tDxS6nEdb24iqKWS814xCrYuJhIbSc4KRhRIB6NKHg4dI/A6LKoHYmI6+p/A==
   dependencies:
     "@jsii/check-node" "1.143.0"
     "@jsii/spec" "1.143.0"
