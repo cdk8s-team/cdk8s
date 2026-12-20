@@ -2345,14 +2345,14 @@ case@^1.6.3:
   resolved "https://registry.yarnpkg.com/case/-/case-1.6.3.tgz#0a4386e3e9825351ca2e6216c60467ff5f1ea1c9"
   integrity sha512-mzDSXIPaFwVDvZAHqZ9VlbyF4yyXRuX6IvB06WvPYkqJVO24kX1PPhv9bfpKNFZyxYFmmgo03HUiD8iklmJYRQ==
 
-cdk8s-cli@^2.207.97:
-  version "2.207.97"
-  resolved "https://registry.yarnpkg.com/cdk8s-cli/-/cdk8s-cli-2.207.97.tgz#16091d8c9d315b03e3d99214a415b56b960e8568"
-  integrity sha512-t3l3GH2oxtu6HwxcAYhElplzcteepqYEt9Qxq8F9EWF1ZdjweXDXm8dRpERX3Ni71I/zVY0D7lfj0n6ftjb9Kw==
+cdk8s-cli@^2.207.98:
+  version "2.207.98"
+  resolved "https://registry.yarnpkg.com/cdk8s-cli/-/cdk8s-cli-2.207.98.tgz#0ab61cf42e2a8451666ed0c38f510bdd9743f1e3"
+  integrity sha512-b4BO8EHzCxiZG/NZpSmc3nrr7tZ6a6v12pqaG8z6THv8u8qdZhSZRLb7PYP+8C+rIAJSYJheyWioZzAsGK4sMg==
   dependencies:
     "@types/node" "^16"
     ajv "^8.20.0"
-    cdk8s "^2.70.137"
+    cdk8s "^2.70.138"
     cdk8s-plus-33 "^2.5.63"
     codemaker "^1.144.0"
     colors "1.4.0"
@@ -2375,31 +2375,31 @@ cdk8s-plus-33@^2.5.63:
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s-plus-35@^2.0.25:
-  version "2.0.25"
-  resolved "https://registry.yarnpkg.com/cdk8s-plus-35/-/cdk8s-plus-35-2.0.25.tgz#a85df9c43c3392a65078f538d50b746364dd97b5"
-  integrity sha512-QD0Csc/1LDSeNzjAHAGHzSsq1mve9NPPMbyzpQkHiO2usg5IYAwzKLJ2oT4PpjwWYwplZ5uE/FJQBwk0vhvxaA==
+cdk8s-plus-35@^2.0.26:
+  version "2.0.26"
+  resolved "https://registry.yarnpkg.com/cdk8s-plus-35/-/cdk8s-plus-35-2.0.26.tgz#4848dc224bb5e3fe633bb4add46438588ae607dd"
+  integrity sha512-/34xKALrwSJNheg/nw+e8NdQPsySB3sk9ftil8elIZHokbcs5PQMBRA7PgLTwByR0JzqW14qWkwMhasFv5sNAQ==
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s-plus-36@^2.0.22:
-  version "2.0.22"
-  resolved "https://registry.yarnpkg.com/cdk8s-plus-36/-/cdk8s-plus-36-2.0.22.tgz#66c8e079a63c5d0ef5d4d092c3a2c9d4dcaf9415"
-  integrity sha512-nGD9mCjTs7TsD2atyZSrAPcKC75A+1k8rZYCMunQvPnyeDUeI97W0gOaK9I5zvBXOZHCdYWBFXSLzJSUWcc1wQ==
-  dependencies:
-    minimatch "^9.0.9"
-
-cdk8s-plus-37@^2.0.23:
+cdk8s-plus-36@^2.0.23:
   version "2.0.23"
-  resolved "https://registry.yarnpkg.com/cdk8s-plus-37/-/cdk8s-plus-37-2.0.23.tgz#143b7e67a8c83b53e25ffcd37b2ae0e544af3cc8"
-  integrity sha512-pyZ2327kyGu+m+tsxM9U9aIJpRkv64O7SPkwPK9zRdl48WyvXunaZtu1QIL3mhtytNNfkldw8tfTt5HZ60TC4Q==
+  resolved "https://registry.yarnpkg.com/cdk8s-plus-36/-/cdk8s-plus-36-2.0.23.tgz#9c0ec4431ac10f8c8d8364d6b7edadc55fd537bd"
+  integrity sha512-rNGCk1ALiM8h8UezYrECJVP26muBzw84n4X5a4HevmZqUXN/uL97H7xfNzUBPTqI0T0k2MdIKAL8hgc7lS5Xmw==
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s@^2.70.137:
-  version "2.70.137"
-  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.137.tgz#243d4c11c7536c27da3c5419bdfc618aaee57ad1"
-  integrity sha512-YyQRkvUXeUCBGFzuZekdIBZ56InC7i8K/3TZNZMO/cIGvBlqZXGnkEgD+Tg0I73EibbkDpFQQPaQhR08c/IaIA==
+cdk8s-plus-37@^2.0.24:
+  version "2.0.24"
+  resolved "https://registry.yarnpkg.com/cdk8s-plus-37/-/cdk8s-plus-37-2.0.24.tgz#94215a16c812afa18cdf2ba08700d4d7d92bc8c4"
+  integrity sha512-px0DJF5vP9uRSj4XXoMXabUTD+DLFsAIzy5E3TYaIOqqUGcxj1uwihvVFGnTePtVYi19iqSI6JhgJFQ51vdskw==
+  dependencies:
+    minimatch "^9.0.9"
+
+cdk8s@^2.70.138:
+  version "2.70.138"
+  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.138.tgz#25674f7c32033fb2b2e0ee0536f0745f718c9d85"
+  integrity sha512-CSNsn0omrZLtsFsy9SslebvsMBHBFRazAE27b8JroPW4/nLsqffJgx/5uZ19fDWUDZeNANSxnSZyCnG7lWyaAw==
   dependencies:
     fast-json-patch "^3.2.0"
     follow-redirects "^1.16.3"
