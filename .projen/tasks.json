@@ -174,7 +174,7 @@
       "name": "rotate-cdk8s-plus",
       "steps": [
         {
-          "exec": "ts-node src/rotate-cdk8s-plus.ts 37"
+          "exec": "ts-node src/rotate-cdk8s-plus.ts 38"
         }
       ]
     },
@@ -278,7 +278,7 @@
             "--peer",
             "--no-deprecated",
             "--dep=dev,prod",
-            "--filter=@types/jest,cdk8s,cdk8s-cli,cdk8s-plus-35,cdk8s-plus-36,cdk8s-plus-37,eslint-import-resolver-typescript,eslint-plugin-import,jest,lerna,semver,ts-jest,ts-node"
+            "--filter=@types/jest,cdk8s,cdk8s-cli,cdk8s-plus-36,cdk8s-plus-37,cdk8s-plus-38,eslint-import-resolver-typescript,eslint-plugin-import,jest,lerna,semver,ts-jest,ts-node"
           ]
         },
         {
@@ -295,9 +295,9 @@
             "@typescript-eslint/parser",
             "cdk8s",
             "cdk8s-cli",
-            "cdk8s-plus-35",
             "cdk8s-plus-36",
             "cdk8s-plus-37",
+            "cdk8s-plus-38",
             "constructs",
             "eslint-import-resolver-typescript",
             "eslint-plugin-import",

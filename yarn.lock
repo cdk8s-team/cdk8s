@@ -2362,13 +2362,6 @@ cdk8s-plus-33@^2.5.63:
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s-plus-35@^2.0.29:
-  version "2.0.29"
-  resolved "https://registry.yarnpkg.com/cdk8s-plus-35/-/cdk8s-plus-35-2.0.29.tgz#bbf0812111d973ae72fac239a1fff27d64a23b86"
-  integrity sha512-CvqhVvuhTaWflJT8rIlJx3XYfvZqKqajT2NqpzQL6/kkLJUwdgSuiQzJdzwRrpssa/z7rY1tf78m6xLhKu5ylA==
-  dependencies:
-    minimatch "^9.0.9"
-
 cdk8s-plus-36@^2.0.26:
   version "2.0.26"
   resolved "https://registry.yarnpkg.com/cdk8s-plus-36/-/cdk8s-plus-36-2.0.26.tgz#711108964ba806fdc01aa6b75eb120eb27174437"
@@ -2380,6 +2373,13 @@ cdk8s-plus-37@^2.0.27:
   version "2.0.27"
   resolved "https://registry.yarnpkg.com/cdk8s-plus-37/-/cdk8s-plus-37-2.0.27.tgz#3e440261adb145065cd26d52ff2000d0d7423b4d"
   integrity sha512-no3gym8Ja+R0GrqUYBBWbrVDFt66x9SvWaYjv6StoF/kSigHtuQFRCkS7Pba/Y9ujXFpe+eVsqNxKcQoIH4dDA==
+  dependencies:
+    minimatch "^9.0.9"
+
+cdk8s-plus-38@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.npmjs.org/cdk8s-plus-38/-/cdk8s-plus-38-2.0.0.tgz#640401be71b4019b0a3462518724e49bd929421b"
+  integrity sha512-2h+dxFw4F3q9mLVo4m6JSDP1Ss2IgOp7ov/V9CF2H0WPeUs9SXIfUjlIznEoGKj5CxgK7r+BCZgYKUpOCmWsUQ==
   dependencies:
     minimatch "^9.0.9"
 
