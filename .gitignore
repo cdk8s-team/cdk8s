@@ -56,7 +56,6 @@ junit.xml
 !/.github/ISSUE_TEMPLATE/config.yml
 !/SECURITY.md
 !/.github/workflows/security.yml
-!/.github/workflows/triage.yml
 !/.github/workflows/stale.yml
 !/.github/workflows/upgrade-configuration.yml
 !/.github/workflows/upgrade-dev-dependencies.yml
@@ -69,13 +68,13 @@ dist/
 /docs/reference/cdk8s/java.md
 /docs/reference/cdk8s/typescript.md
 /docs/reference/cdk8s/python.md
+/docs/reference/cdk8s-plus-38/java.md
+/docs/reference/cdk8s-plus-38/typescript.md
+/docs/reference/cdk8s-plus-38/python.md
 /docs/reference/cdk8s-plus-37/java.md
 /docs/reference/cdk8s-plus-37/typescript.md
 /docs/reference/cdk8s-plus-37/python.md
 /docs/reference/cdk8s-plus-36/java.md
 /docs/reference/cdk8s-plus-36/typescript.md
 /docs/reference/cdk8s-plus-36/python.md
-/docs/reference/cdk8s-plus-35/java.md
-/docs/reference/cdk8s-plus-35/typescript.md
-/docs/reference/cdk8s-plus-35/python.md
 !/.projenrc.ts
