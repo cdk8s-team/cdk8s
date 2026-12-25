@@ -2010,6 +2010,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#headless-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Headless Services
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -4085,6 +4096,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#headless-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Headless Services
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -4136,6 +4158,25 @@ The most common selector method is using labels.</p>
 
 <span class="c1">// make the service bind to port 9000 and redirect to port 80 on the associated containers.</span>
 <span class="nx">frontends</span><span class="p">.</span><span class="nx">bind</span><span class="p">({</span><span class="nx">port</span><span class="o">:</span><span class="w"> </span><span class="kt">9000</span><span class="p">,</span><span class="w"> </span><span class="nx">targetPort</span><span class="o">:</span><span class="w"> </span><span class="kt">80</span><span class="p">})</span>
+</code></pre></div>
+<h2 id="headless-services">Headless Services<a class="headerlink" href="#headless-services" title="Permanent link">&para;</a></h2>
+<p>Services that don&rsquo;t need load-balancing or a single service IP can be made
+headless by setting <code>clusterIP</code> to <code>None</code>. Since headless services are not
+proxied, they can be configured without any ports, for example when they are
+only used for DNS-based discovery of the selected pods:</p>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nx">k</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'cdk8s'</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nx">kplus</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'cdk8s-plus-37'</span><span class="p">;</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">app</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">k</span><span class="p">.</span><span class="nx">App</span><span class="p">();</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">chart</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">k</span><span class="p">.</span><span class="nx">Chart</span><span class="p">(</span><span class="nx">app</span><span class="p">,</span><span class="w"> </span><span class="s1">'Chart'</span><span class="p">);</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">backend</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">kplus</span><span class="p">.</span><span class="nx">Deployment</span><span class="p">(</span><span class="nx">chart</span><span class="p">,</span><span class="w"> </span><span class="s1">'Backend'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">containers</span><span class="o">:</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="nx">image</span><span class="o">:</span><span class="w"> </span><span class="s1">'backend'</span><span class="w"> </span><span class="p">}],</span>
+<span class="p">});</span>
+
+<span class="ow">new</span><span class="w"> </span><span class="nx">kplus</span><span class="p">.</span><span class="nx">Service</span><span class="p">(</span><span class="nx">chart</span><span class="p">,</span><span class="w"> </span><span class="s1">'Headless'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">clusterIP</span><span class="o">:</span><span class="w"> </span><span class="s1">'None'</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">selector</span><span class="o">:</span><span class="w"> </span><span class="kt">backend</span><span class="p">,</span>
+<span class="p">});</span>
 </code></pre></div>
 
 

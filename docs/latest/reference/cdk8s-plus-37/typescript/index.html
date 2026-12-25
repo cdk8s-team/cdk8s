@@ -15351,6 +15351,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#supplementalgroupspolicy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SupplementalGroupsPolicy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#tainteffect" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -28159,6 +28170,17 @@
     <span class="md-ellipsis">
       
         ServiceType
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supplementalgroupspolicy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SupplementalGroupsPolicy
       
     </span>
   </a>
@@ -158999,6 +159021,16 @@ Account (for example, default).</p>
 <td>The GID to run the entrypoint of the container process.</td>
 </tr>
 <tr>
+<td><code><a href="#cdk8s-plus-37.PodSecurityContextProps.property.supplementalGroups">supplementalGroups</a></code></td>
+<td><code>number[]</code></td>
+<td>A list of groups applied to the first process run in each container, in addition to the container&rsquo;s primary GID and fsGroup (if specified).</td>
+</tr>
+<tr>
+<td><code><a href="#cdk8s-plus-37.PodSecurityContextProps.property.supplementalGroupsPolicy">supplementalGroupsPolicy</a></code></td>
+<td><code><a href="#cdk8s-plus-37.SupplementalGroupsPolicy">SupplementalGroupsPolicy</a></code></td>
+<td>Defines how supplemental groups of the first container processes are calculated.</td>
+</tr>
+<tr>
 <td><code><a href="#cdk8s-plus-37.PodSecurityContextProps.property.sysctls">sysctls</a></code></td>
 <td><code><a href="#cdk8s-plus-37.Sysctl">Sysctl</a>[]</code></td>
 <td>Sysctls hold a list of namespaced sysctls used for the pod.</td>
@@ -159050,6 +159082,27 @@ It will have no effect on ephemeral volume types such as: secret, configmaps and
 <li><em>Default:</em> Group configured by container runtime</li>
 </ul>
 <p>The GID to run the entrypoint of the container process.</p>
+<hr />
+<h5 id="supplementalgroupsoptional_1"><code>supplementalGroups</code><sup>Optional</sup> <a name="supplementalGroups" id="cdk8s-plus-37.PodSecurityContextProps.property.supplementalGroups"></a><a class="headerlink" href="#supplementalgroupsoptional_1" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="nx">supplementalGroups</span><span class="o">:</span><span class="w"> </span><span class="kt">number</span><span class="p">[];</span>
+</code></pre></div>
+<ul>
+<li><em>Type:</em> number[]</li>
+<li><em>Default:</em> No additional groups are added.</li>
+</ul>
+<p>A list of groups applied to the first process run in each container, in addition to the container&rsquo;s primary GID and fsGroup (if specified).</p>
+<hr />
+<h5 id="supplementalgroupspolicyoptional_1"><code>supplementalGroupsPolicy</code><sup>Optional</sup> <a name="supplementalGroupsPolicy" id="cdk8s-plus-37.PodSecurityContextProps.property.supplementalGroupsPolicy"></a><a class="headerlink" href="#supplementalgroupspolicyoptional_1" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="nx">supplementalGroupsPolicy</span><span class="o">:</span><span class="w"> </span><span class="kt">SupplementalGroupsPolicy</span><span class="p">;</span>
+</code></pre></div>
+<ul>
+<li><em>Type:</em> <a href="#cdk8s-plus-37.SupplementalGroupsPolicy">SupplementalGroupsPolicy</a></li>
+<li><em>Default:</em> Unset, Kubernetes uses SupplementalGroupsPolicy.MERGE.</li>
+</ul>
+<p>Defines how supplemental groups of the first container processes are calculated.</p>
+<blockquote>
+<p><a href="https://kubernetes.io/docs/tasks/configure-pod-container/security-context/#configure-fine-grained-supplementalgroups-control-for-a-pod">https://kubernetes.io/docs/tasks/configure-pod-container/security-context/#configure-fine-grained-supplementalgroups-control-for-a-pod</a></p>
+</blockquote>
 <hr />
 <h5 id="sysctlsoptional_1"><code>sysctls</code><sup>Optional</sup> <a name="sysctls" id="cdk8s-plus-37.PodSecurityContextProps.property.sysctls"></a><a class="headerlink" href="#sysctlsoptional_1" title="Permanent link">&para;</a></h5>
 <div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="nx">sysctls</span><span class="o">:</span><span class="w"> </span><span class="kt">Sysctl</span><span class="p">[];</span>
@@ -162836,7 +162889,7 @@ value cannot be specified unless &ldquo;NodeUnprepareResources&rdquo; is also li
 <tr>
 <td><code><a href="#cdk8s-plus-37.RoleBindingProps.property.role">role</a></code></td>
 <td><code><a href="#cdk8s-plus-37.IRole">IRole</a></code></td>
-<td>The role to bind to.</td>
+<td>The role to bind to. A RoleBinding can reference a Role or a ClusterRole.</td>
 </tr>
 </tbody>
 </table>
@@ -162855,8 +162908,10 @@ value cannot be specified unless &ldquo;NodeUnprepareResources&rdquo; is also li
 <ul>
 <li><em>Type:</em> <a href="#cdk8s-plus-37.IRole">IRole</a></li>
 </ul>
-<p>The role to bind to.</p>
-<p>A RoleBinding can reference a Role or a ClusterRole.</p>
+<p>The role to bind to. A RoleBinding can reference a Role or a ClusterRole.</p>
+<p>Since a RoleBinding can only reference a Role in its own namespace, the
+namespace of a referenced <code>Role</code> is used for the RoleBinding unless
+<code>metadata.namespace</code> is explicitly specified.</p>
 <hr />
 <h3 id="rolepolicyrule">RolePolicyRule <a name="RolePolicyRule" id="cdk8s-plus-37.RolePolicyRule"></a><a class="headerlink" href="#rolepolicyrule" title="Permanent link">&para;</a></h3>
 <p>Policy rule of a `Role.</p>
@@ -175697,6 +175752,11 @@ the remaining un-ignored taints have the indicated effects on the pod. In partic
 <td><em>No description.</em></td>
 </tr>
 <tr>
+<td><code><a href="#cdk8s-plus-37.PodSecurityContext.property.supplementalGroups">supplementalGroups</a></code></td>
+<td><code>number[]</code></td>
+<td><em>No description.</em></td>
+</tr>
+<tr>
 <td><code><a href="#cdk8s-plus-37.PodSecurityContext.property.sysctls">sysctls</a></code></td>
 <td><code><a href="#cdk8s-plus-37.Sysctl">Sysctl</a>[]</code></td>
 <td><em>No description.</em></td>
@@ -175709,6 +175769,11 @@ the remaining un-ignored taints have the indicated effects on the pod. In partic
 <tr>
 <td><code><a href="#cdk8s-plus-37.PodSecurityContext.property.group">group</a></code></td>
 <td><code>number</code></td>
+<td><em>No description.</em></td>
+</tr>
+<tr>
+<td><code><a href="#cdk8s-plus-37.PodSecurityContext.property.supplementalGroupsPolicy">supplementalGroupsPolicy</a></code></td>
+<td><code><a href="#cdk8s-plus-37.SupplementalGroupsPolicy">SupplementalGroupsPolicy</a></code></td>
 <td><em>No description.</em></td>
 </tr>
 <tr>
@@ -175733,6 +175798,13 @@ the remaining un-ignored taints have the indicated effects on the pod. In partic
 <li><em>Type:</em> <a href="#cdk8s-plus-37.FsGroupChangePolicy">FsGroupChangePolicy</a></li>
 </ul>
 <hr />
+<h5 id="supplementalgroupsrequired"><code>supplementalGroups</code><sup>Required</sup> <a name="supplementalGroups" id="cdk8s-plus-37.PodSecurityContext.property.supplementalGroups"></a><a class="headerlink" href="#supplementalgroupsrequired" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="nx">supplementalGroups</span><span class="o">:</span><span class="w"> </span><span class="kt">number</span><span class="p">[];</span>
+</code></pre></div>
+<ul>
+<li><em>Type:</em> number[]</li>
+</ul>
+<hr />
 <h5 id="sysctlsrequired"><code>sysctls</code><sup>Required</sup> <a name="sysctls" id="cdk8s-plus-37.PodSecurityContext.property.sysctls"></a><a class="headerlink" href="#sysctlsrequired" title="Permanent link">&para;</a></h5>
 <div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="nx">sysctls</span><span class="o">:</span><span class="w"> </span><span class="kt">Sysctl</span><span class="p">[];</span>
 </code></pre></div>
@@ -175752,6 +175824,13 @@ the remaining un-ignored taints have the indicated effects on the pod. In partic
 </code></pre></div>
 <ul>
 <li><em>Type:</em> number</li>
+</ul>
+<hr />
+<h5 id="supplementalgroupspolicyoptional_2"><code>supplementalGroupsPolicy</code><sup>Optional</sup> <a name="supplementalGroupsPolicy" id="cdk8s-plus-37.PodSecurityContext.property.supplementalGroupsPolicy"></a><a class="headerlink" href="#supplementalgroupspolicyoptional_2" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="nx">supplementalGroupsPolicy</span><span class="o">:</span><span class="w"> </span><span class="kt">SupplementalGroupsPolicy</span><span class="p">;</span>
+</code></pre></div>
+<ul>
+<li><em>Type:</em> <a href="#cdk8s-plus-37.SupplementalGroupsPolicy">SupplementalGroupsPolicy</a></li>
 </ul>
 <hr />
 <h5 id="useroptional_15"><code>user</code><sup>Optional</sup> <a name="user" id="cdk8s-plus-37.PodSecurityContext.property.user"></a><a class="headerlink" href="#useroptional_15" title="Permanent link">&para;</a></h5>
@@ -179290,9 +179369,37 @@ are automatically created.</p>
 <p>Note: You need either kube-dns version 1.7 or CoreDNS version 0.0.8 or higher to use the ExternalName type.</p>
 </blockquote>
 <hr />
+<h3 id="supplementalgroupspolicy">SupplementalGroupsPolicy <a name="SupplementalGroupsPolicy" id="cdk8s-plus-37.SupplementalGroupsPolicy"></a><a class="headerlink" href="#supplementalgroupspolicy" title="Permanent link">&para;</a></h3>
+<p>Defines how supplemental groups of the first container processes are calculated.</p>
+<h4 id="members_28">Members <a name="Members" id="Members"></a><a class="headerlink" href="#members_28" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th><strong>Name</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code><a href="#cdk8s-plus-37.SupplementalGroupsPolicy.MERGE">MERGE</a></code></td>
+<td>The group memberships defined in <code>/etc/group</code> of the container image for the container&rsquo;s primary user are merged with <code>fsGroup</code> and <code>supplementalGroups</code>.</td>
+</tr>
+<tr>
+<td><code><a href="#cdk8s-plus-37.SupplementalGroupsPolicy.STRICT">STRICT</a></code></td>
+<td>Only the group IDs specified in <code>fsGroup</code>, <code>supplementalGroups</code> and <code>group</code> are attached as supplementary groups, ignoring any group memberships defined in the container image.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h5 id="merge"><code>MERGE</code> <a name="MERGE" id="cdk8s-plus-37.SupplementalGroupsPolicy.MERGE"></a><a class="headerlink" href="#merge" title="Permanent link">&para;</a></h5>
+<p>The group memberships defined in <code>/etc/group</code> of the container image for the container&rsquo;s primary user are merged with <code>fsGroup</code> and <code>supplementalGroups</code>.</p>
+<hr />
+<h5 id="strict"><code>STRICT</code> <a name="STRICT" id="cdk8s-plus-37.SupplementalGroupsPolicy.STRICT"></a><a class="headerlink" href="#strict" title="Permanent link">&para;</a></h5>
+<p>Only the group IDs specified in <code>fsGroup</code>, <code>supplementalGroups</code> and <code>group</code> are attached as supplementary groups, ignoring any group memberships defined in the container image.</p>
+<hr />
 <h3 id="tainteffect">TaintEffect <a name="TaintEffect" id="cdk8s-plus-37.TaintEffect"></a><a class="headerlink" href="#tainteffect" title="Permanent link">&para;</a></h3>
 <p>Taint effects.</p>
-<h4 id="members_28">Members <a name="Members" id="Members"></a><a class="headerlink" href="#members_28" title="Permanent link">&para;</a></h4>
+<h4 id="members_29">Members <a name="Members" id="Members"></a><a class="headerlink" href="#members_29" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
