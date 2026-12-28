@@ -263,10 +263,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@cdk8s/projen-common@^0.1.75":
-  version "0.1.75"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.75.tgz#aac34086a2834adb670684f1eb162e21eb0ce3ba"
-  integrity sha512-5dsXq0KNSDennYIn/hZORXILcEPI2jcmFdp76t8tPZ+8150AO6WFSxGAO+hlyVJTPAEE02IxJE5QxkcgtDQ8lA==
+"@cdk8s/projen-common@^0.1.76":
+  version "0.1.76"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.76.tgz#8cc16fe38a064410548eda689011b7e333d5a7d7"
+  integrity sha512-KJqQHf7OFmrbCCo08S8Pc2IeYXAvuU3xi9dHRhcs73Y8/fIS4v+8IbN8Aw1vWuJZXs6ZkueoKFaiHpUnbKHDPg==
   dependencies:
     codemaker "^1.145.0"
     deepmerge "^4.3.1"
@@ -284,9 +284,9 @@
   integrity sha512-eQ4QXKedvwYFUeLhGSjDzJVuwaTlGNQzZ5S0n9YdRRc9TSRbx5BSNNPzVz+sJUKlm/69zpg7XfckukJz4JiKEQ==
 
 "@dsherret/shell@^0.7.2":
-  version "0.7.3"
-  resolved "https://registry.yarnpkg.com/@dsherret/shell/-/shell-0.7.3.tgz#667ab5b796c55fd2402979802b8c61c992cb1424"
-  integrity sha512-hcNlFuxR6hmKbS3fH3Wjgqtcynrt2wz04Di4QcVVkfegEnx3I+yzMQDXjwP08isowTq+3EWjWK/YBhbkX/1HFw==
+  version "0.7.4"
+  resolved "https://registry.yarnpkg.com/@dsherret/shell/-/shell-0.7.4.tgz#51b9c623327ecd2b4ddcbc647dc837f95ba99516"
+  integrity sha512-CsLvpI3idflsgkLhUWd3oCOQxeC8KxCT67GdTDtppqTotz9k78Y6FTBAosztC76gqpaQzQzpDOT1VsPXyo/hUw==
   dependencies:
     "@dsherret/path" "^0.3.4"
     "@dsherret/which" "^0.8.0"
@@ -6669,10 +6669,10 @@ proggy@^2.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-2.0.0.tgz#154bb0e41d3125b518ef6c79782455c2c47d94e1"
   integrity sha512-69agxLtnI8xBs9gUGqEnK26UfiexpHy+KUpBQWabiytQjnn5wFY8rklAi7GRfABIuPNnQ/ik48+LGLkYYJcy4A==
 
-projen@^0.105.47:
-  version "0.105.47"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.47.tgz#af03b6f554ac55244a1076e327e4307ac7873dcb"
-  integrity sha512-ECqMcnhjOvYIwRrsaBTMxwrEMbN9XugtNpoc4foKkO+iwptwtKuwf1SmsKKZgOLUpz0C8c8WUmcNTe0pJostUw==
+projen@^0.105.48:
+  version "0.105.48"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.48.tgz#317c1247a3d1376cf9003a11dfd05af43064d504"
+  integrity sha512-7odYd7xz4E31/GoQM5ohYsOXEN0qZSBhvj1hWD94hWXbVLzgpVHxO3mnNhDjQg6Z/3xtWnm84Uu+4i4jcTefIg==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
