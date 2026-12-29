@@ -263,10 +263,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@cdk8s/projen-common@^0.1.76":
-  version "0.1.76"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.76.tgz#8cc16fe38a064410548eda689011b7e333d5a7d7"
-  integrity sha512-KJqQHf7OFmrbCCo08S8Pc2IeYXAvuU3xi9dHRhcs73Y8/fIS4v+8IbN8Aw1vWuJZXs6ZkueoKFaiHpUnbKHDPg==
+"@cdk8s/projen-common@^0.1.77":
+  version "0.1.77"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.77.tgz#848fd9b28667900440d2e30cf443ee868ff7f4de"
+  integrity sha512-IaP4saznH9QsfAgHD5KY6MJFshPs5ZcKWx29Dz2pf1xPJTQnYL7qjHIQXKAmL6x9U7cAVPsEvHtUMAiwF828Fg==
   dependencies:
     codemaker "^1.145.0"
     deepmerge "^4.3.1"
@@ -279,11 +279,11 @@
     "@jridgewell/trace-mapping" "0.3.9"
 
 "@dsherret/path@^0.3.4":
-  version "0.3.4"
-  resolved "https://registry.yarnpkg.com/@dsherret/path/-/path-0.3.4.tgz#aa351b24bd9850b6bbc43ca05847f6a7b4468d04"
-  integrity sha512-eQ4QXKedvwYFUeLhGSjDzJVuwaTlGNQzZ5S0n9YdRRc9TSRbx5BSNNPzVz+sJUKlm/69zpg7XfckukJz4JiKEQ==
+  version "0.3.5"
+  resolved "https://registry.yarnpkg.com/@dsherret/path/-/path-0.3.5.tgz#b13e16e572ec2fdc83fec22683d11c3a7ae1fb24"
+  integrity sha512-mrNmcNXQ+wLSMg4G+17beFbdh1o+FSCb17rWilC927J9vGlbcRolg5x+ZVuQ06K7arb6A0kxYRmTcXp+LVpw/A==
 
-"@dsherret/shell@^0.7.2":
+"@dsherret/shell@^0.7.4":
   version "0.7.4"
   resolved "https://registry.yarnpkg.com/@dsherret/shell/-/shell-0.7.4.tgz#51b9c623327ecd2b4ddcbc647dc837f95ba99516"
   integrity sha512-CsLvpI3idflsgkLhUWd3oCOQxeC8KxCT67GdTDtppqTotz9k78Y6FTBAosztC76gqpaQzQzpDOT1VsPXyo/hUw==
@@ -2638,9 +2638,9 @@ console-control-strings@^1.1.0:
   integrity sha512-ty/fTekppD2fIwRvnZAVdeOiGd1c7YXEixbgJTNzqcxJWKQnjJ/V1bNEEE6hygpM3WjwHFUVK6HTjWSzV4a8sQ==
 
 console-static-text@^0.3.5:
-  version "0.3.5"
-  resolved "https://registry.yarnpkg.com/console-static-text/-/console-static-text-0.3.5.tgz#a786e82c1b05607fa631582b7850d839517ec9a6"
-  integrity sha512-/iyYUmmAGDUQXbDA3drgIUmOEi0FB2TxfmcFt24YhWQaEsaWh3Cf+30vdS4lhQTX2713EdxQljRqoETLkzPk3w==
+  version "0.3.7"
+  resolved "https://registry.yarnpkg.com/console-static-text/-/console-static-text-0.3.7.tgz#9a22871f659ff59c372e2b12df4aa99f4f1c0b88"
+  integrity sha512-HfGbifAJJaJIkWKnDJJBmHS2jiw88Kacf7s1Dzcs6mVLzsY+lGKTZ1CajRbTZvn/7VxPOV7nUefFcIB+pain+w==
 
 constructs@^10.0.0, constructs@^10.5.0, constructs@^10.8.1:
   version "10.8.1"
@@ -2833,12 +2833,12 @@ dateformat@^3.0.3:
   integrity sha512-jyCETtSl3VMZMWeRo7iY1FL19ges1t55hMo5yaam4Jrsm5EPL89UQkoQRyiI+Yf4k8r2ZpdngkV8hr1lIdjb3Q==
 
 dax@^0.50.2:
-  version "0.50.2"
-  resolved "https://registry.yarnpkg.com/dax/-/dax-0.50.2.tgz#8cc47372f0d58f26bbd523ae9ba8fc127f23d4c8"
-  integrity sha512-I8dkTGtFAds0KLugSbI34CwBcrAfs0uchcm/RF/lC/T4Mg9W5/ceETZmxECfXoxyJostJSIhGsJ2vBB35zQJlw==
+  version "0.50.3"
+  resolved "https://registry.yarnpkg.com/dax/-/dax-0.50.3.tgz#1ab3bb48c6f884288a4caaccae3fde4a9ab623d6"
+  integrity sha512-jn9J5CMkzT8CemBAzK/q+fkWYeKFbrlu/duvQqXYaPbHniQtsUfRN2HJRtWUHc2wEC8i+A8bltkS0cuq3Cbayg==
   dependencies:
     "@dsherret/path" "^0.3.4"
-    "@dsherret/shell" "^0.7.2"
+    "@dsherret/shell" "^0.7.4"
     undici-types "^5.26"
 
 debug@4, debug@^4.1.0, debug@^4.1.1, debug@^4.3.1, debug@^4.3.2, debug@^4.3.4, debug@^4.4.0, debug@^4.4.3:
@@ -3493,7 +3493,7 @@ fast-glob@^3.3.3:
     merge2 "^1.3.0"
     micromatch "^4.0.8"
 
-fast-json-patch@^3.2.0, fast-json-patch@^3.2.1:
+fast-json-patch@^3.2.1:
   version "3.2.1"
   resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.2.1.tgz#0f941085fd66ffe7ea781d931e701c37c4e757f5"
   integrity sha512-Brt3h3grOafqydLKpK7TClnIHFE9ScO0oLiaic+m3N+3eVDh5JVmpWgusp1HhDOx0P31SfCpXug0syv75zlzCQ==
@@ -6684,10 +6684,10 @@ proggy@^2.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-2.0.0.tgz#154bb0e41d3125b518ef6c79782455c2c47d94e1"
   integrity sha512-69agxLtnI8xBs9gUGqEnK26UfiexpHy+KUpBQWabiytQjnn5wFY8rklAi7GRfABIuPNnQ/ik48+LGLkYYJcy4A==
 
-projen@^0.105.48:
-  version "0.105.48"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.48.tgz#317c1247a3d1376cf9003a11dfd05af43064d504"
-  integrity sha512-7odYd7xz4E31/GoQM5ohYsOXEN0qZSBhvj1hWD94hWXbVLzgpVHxO3mnNhDjQg6Z/3xtWnm84Uu+4i4jcTefIg==
+projen@^0.105.49:
+  version "0.105.49"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.49.tgz#7bd523f3cad0405016cba8a343b1f206dbbdfe36"
+  integrity sha512-v/gcQGSxia6kOiCqw5wDXzMM2g7q6LQWvqIitcXViFoxnI0sOqveoOwB6CBX7J45UgBfGq5Mf1GDt5Y20C98Sg==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -6697,7 +6697,7 @@ projen@^0.105.48:
     conventional-changelog-config-spec "^2.1.0"
     dax "^0.50.2"
     fast-glob "^3.3.3"
-    fast-json-patch "^3.2.0"
+    fast-json-patch "^3.2.1"
     ini "^2.0.0"
     parse-conflict-json "^4.0.0"
     properties-file "^5.0.8"
